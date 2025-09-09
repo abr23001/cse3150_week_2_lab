@@ -1,0 +1,18 @@
+
+.pytest_cache/
+__pycache__/
+parser_app
+test.py
+
+*.o
+*.out
+
+
+*.swp
+
+# Ignore temporary logs
+*.log
+*.tmp
+
+!src/
+!include/
