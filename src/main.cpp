@@ -7,9 +7,9 @@ using std::cout, std::cin, std::string, std::endl, std::getline, StringUtils::pa
 int main() {
     string name;
     string email;
-    cout << "Please enter your full name: " << endl;
+    //cout << "Please enter your full name: " << endl;
     getline(cin, name);
-    cout << "Please enter your email: " << endl;
+    //cout << "Please enter your email: " << endl;
     getline(cin, email);
 
     string* firstName = new string;
